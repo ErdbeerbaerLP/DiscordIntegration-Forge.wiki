@@ -1,0 +1,45 @@
+### This short page tells you how to setup the discord bot.
+
+## 1. Create your bot.
+
+Open https://discordapp.com/developers/applications/ and click on "New Application".
+
+Name it as you want and give it an App icon (this will be the default avatar image of the Bot). Then on the left side, click on "Bot" and then on the right, click "Add Bot".
+It now should look like this:
+
+![](http://erdbeerbaerapi.tk/dcintegration-example/1.png)
+
+## 2. Add the bot to your discord server
+
+Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.html#536964176)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
+
+![](http://erdbeerbaerapi.tk/dcintegration-example/4.png)
+
+## 3. Enable developer mode in your discord app
+
+Open Discord Settings, go to appearance and enable developer mode.
+
+![](http://erdbeerbaerapi.tk/dcintegration-example/2.png)
+
+## 4. Configurate the server
+
+On your server, install the mod and start the server once. Stop it again and open the file `SERVER/config/Discord-Integration.cfg`. Into this file set the value of `BOT_TOKEN` to the your bot token, which you can copy from the bot page in `1.`
+
+Now go into your discord server and right click the channel, in which the bot should be working in. Click `Copy ID`
+
+![](http://erdbeerbaerapi.tk/dcintegration-example/3.png)
+
+Then paste it into the config at the value of `CHANNEL_ID`.
+
+
+Now go to your server settings and open the "Roles" tab. Now right click and copy the ID of your Admin role. This will be used for admin commands. Make sure to not give the role to wrong people, or they can kick players or stop the server! In the config, scroll down to "commands" and paste the role ID after `ADMIN_ROLE_ID=`
+
+![](http://erdbeerbaerapi.tk/dcintegration-example/5.png)
+
+**Save the config now**
+
+## 6. Start the server and test it
+After your server started up, it should look like one of theese (depending on your settings!):
+
+![](http://erdbeerbaerapi.tk/dcintegration-example/6.png)
+
