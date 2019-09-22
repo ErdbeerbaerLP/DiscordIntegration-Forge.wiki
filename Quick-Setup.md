@@ -38,7 +38,7 @@ Now go to your server settings and open the "Roles" tab. Now right click and cop
 
 **Save the config now**
 
-## 6. Start the server and test it
+## 5. Start the server and test it
 After your server started up, it should look like one of theese (depending on your settings!):
 
 ![](http://erdbeerbaerapi.tk/dcintegration-example/6.png)
