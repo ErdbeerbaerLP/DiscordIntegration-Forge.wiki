@@ -12,6 +12,7 @@ It now should look like this:
 ## 2. Add the bot to your discord server
 
 Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.html#536964176)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
+The bot itself requires permissions to modify webhooks, send and read messages and manage channels.
 
 ![](http://api.erdbeerbaer.tk/dcintegration-example/4.png)
 
