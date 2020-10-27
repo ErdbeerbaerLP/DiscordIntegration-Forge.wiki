@@ -2,17 +2,16 @@
 
 ## 1. Create your bot.
 
-Open https://discordapp.com/developers/applications/ and click on "New Application".
+Open https://discord.com/developers/applications/ and click on "New Application".
 
 Name it as you want and give it an App icon (this will be the default avatar image of the Bot). Then on the left side, click on "Bot" and then on the right, click "Add Bot".
-It now should look like this:
-
-![](http://api.erdbeerbaer.tk/dcintegration-example/1.png)
+**New Requirement: Enable Server Members Intent on this bot page**
 
 ## 2. Add the bot to your discord server
 
 Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.html#805399632)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
 The bot itself requires permissions to modify webhooks, send and read messages, manage roles and manage channels.
+
 
 ![](http://api.erdbeerbaer.tk/dcintegration-example/4.png)
 
@@ -41,6 +40,6 @@ Now go to your server settings and open the "Roles" tab. Now right click and cop
 
 ## 5. Start the server and test it
 After your server started up, it should look like one of theese (depending on your settings!):
-
+(Images currently unavailable)
 ![](http://api.erdbeerbaer.tk/dcintegration-example/6.png)
 
