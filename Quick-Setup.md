@@ -1,3 +1,6 @@
+#### This page is about to be updated soon to include new changes
+-----------------------
+
 ### This short page tells you how to setup the discord bot.
 
 ## 1. Create your bot.
