@@ -1,6 +1,3 @@
-#### This page is about to be updated soon to include new changes
------------------------
-
 ### This short page tells you how to setup the discord bot.
 
 ## 1. Create your bot.
@@ -8,7 +5,13 @@
 Open https://discord.com/developers/applications/ and click on "New Application".
 
 Name it as you want and give it an App icon (this will be the default avatar image of the Bot). Then on the left side, click on "Bot" and then on the right, click "Add Bot".
-**New Requirement: Enable Server Members Intent on this bot page**
+
+The page should look like this now:
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Bot-Page.png)
+
+
+On this page, enable "Server Members Intent"
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/ServerMembersIntent.png)
 
 ## 2. Add the bot to your discord server
 
@@ -16,13 +19,13 @@ Copy your client ID from the "General Information" tab and enter it on **[this](
 The bot itself requires permissions to modify webhooks, send and read messages, manage roles and manage channels.
 
 
-![](http://api.erdbeerbaer.tk/dcintegration-example/4.png)
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Invite-URL.png)
 
 ## 3. Enable developer mode in your discord app
 
 Open Discord Settings, go to appearance and enable developer mode.
 
-![](http://api.erdbeerbaer.tk/dcintegration-example/2.png)
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Developer-Mode.png)
 
 ## 4. Configurate the server
 On your server, install the mod and start the server once. Stop it again and open the config file.
@@ -34,19 +37,19 @@ In this file, set the value of `botToken` (found below `[general]`) to the your 
 
 Now go into your discord server and right click the channel, in which the bot should be working in. Click `Copy ID`
 
-![](http://api.erdbeerbaer.tk/dcintegration-example/3.png)
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Channel-ID.png)
 
-Then paste it into the config at the value of `CHANNEL_ID`.
+Then paste it into the config at the value of `botChannel`.
 
 
-Now go to your server settings and open the "Roles" tab. Now right click and copy the ID of your Admin role. This will be used for admin commands. Make sure to not give the role to wrong people, or they can kick players or stop the server! In the config, scroll down to "commands" and paste the role ID after `ADMIN_ROLE_ID=`
+Now go to your server settings and open the "Roles" tab. Now right click and copy the ID of your Admin role. This will be used for admin commands. Make sure to not give the role to wrong people, or they can kick players or stop the server! In the config, scroll down to `[commands]` and paste the role ID into `adminRoleIDs = [  "YourRoleIDHere"  ]`
 
-![](http://api.erdbeerbaer.tk/dcintegration-example/5.png)
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/RoleID.png)
 
 **Save the config now**
 
 ## 5. Start the server and test it
 After your server started up, it should look like one of theese (depending on your settings!):
-(Images currently unavailable)
-![](http://api.erdbeerbaer.tk/dcintegration-example/6.png)
+
+![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Example.png)
 
