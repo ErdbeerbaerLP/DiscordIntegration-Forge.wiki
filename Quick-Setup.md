@@ -49,7 +49,7 @@ Now go to your server settings and open the "Roles" tab. Now right click and cop
 **Save the config now**
 
 ## 5. Start the server and test it
-After your server started up, it should look like one of theese (depending on your settings!):
+After your server started up, it should look like one of theese (depending on your settings in `[localization]` and `[webhook]`!):
 
 ![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Example.png)
 
