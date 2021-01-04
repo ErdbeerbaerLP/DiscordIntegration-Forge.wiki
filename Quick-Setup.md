@@ -25,8 +25,12 @@ Open Discord Settings, go to appearance and enable developer mode.
 ![](http://api.erdbeerbaer.tk/dcintegration-example/2.png)
 
 ## 4. Configurate the server
+On your server, install the mod and start the server once. Stop it again and open the config file.
+### Config locations:
+- Spigot: `SERVER/plugins/DiscordIntegration/config.toml`
+- Forge: `SERVER/config/Discord-Integration.toml`
 
-On your server, install the mod and start the server once. Stop it again and open the file `SERVER/config/Discord-Integration.cfg`. Into this file set the value of `BOT_TOKEN` to the your bot token, which you can copy from the bot page in `1.`
+In this file, set the value of `botToken` (found below `[general]`) to the your bot token, which you can copy from the bot page in `1.`
 
 Now go into your discord server and right click the channel, in which the bot should be working in. Click `Copy ID`
 
