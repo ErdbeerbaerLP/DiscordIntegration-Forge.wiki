@@ -15,11 +15,8 @@ On this page, enable "Server Members Intent"
 
 ## 2. Add the bot to your discord server
 
-Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.html#805399632)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
-The bot itself requires permissions to modify webhooks, send and read messages, manage roles and manage channels.
+Copy your client ID from the "General Information" tab and paste it after this URL: `https://discord.com/api/oauth2/authorize?permissions=0&scope=bot%20applications.commands&client_id=` then open it and select the server you want the bot in (you need Administrator permissions to add a bot!).
 
-
-![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Invite-URL.png)
 
 ## 3. Enable developer mode in your discord app
 
