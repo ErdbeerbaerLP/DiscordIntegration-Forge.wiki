@@ -10,7 +10,7 @@ The page should look like this now:
 ![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/Bot-Page.png)
 
 
-On this page, enable "Server Members Intent"
+On this page, enable "Server Members Intent" and `Message Content Intent`
 ![](https://github.com/ErdbeerbaerLP/Discord-Chat-Integration/raw/1.16/images/wiki/ServerMembersIntent.png)
 
 ## 2. Add the bot to your discord server
