@@ -1,1 +1,0 @@
-This will soon contain basic information about how to use the API and how to make an Addon
