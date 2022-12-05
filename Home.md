@@ -1,1 +1,3 @@
-Welcome to the Discord-Chat-Integration wiki!
+Wiki has moved!
+
+==>  https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki
